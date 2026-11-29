@@ -28,6 +28,7 @@ AI, ajanlar, yazılım geliştirme, trading ve web/mobil arayüz tasarımı içi
 - [MCP Starter Kit](./MCP-STARTER-KIT/README.md): VS Code ve diğer MCP istemcileri için kullanıma hazır, güvenli başlangıç yapılandırması
 - [Codex + Rocket Fuel + OmniRoute](./MCP-STARTER-KIT/CODEX-OMNIROUTE.md): opsiyonel çoklu-ajan ve AI gateway entegrasyon rehberi
 - [GitHub Kaynak Haritası](./GITHUB-KAYNAK-HARITASI.md): 93 küratörlü ana kaynak, teknoloji kombinasyonları ve güvenlik kuralları
+- [Muhasebe ve OCR Türkiye Kaynakları](./MUHASEBE-OCR-TURKIYE-KAYNAKLARI.md): PaddleOCR ve OpenAccountants Türkiye paketi için doğrulanmış kaynak bağlantıları ve lisans notları
 - [Kullanım Rehberi](./KULLANIM-REHBERI.md): seçim, değerlendirme ve uygulama akışı
 - [Katkı Rehberi](./CONTRIBUTING.md): yeni kaynak önerme ve güncelleme ölçütleri
 - [Makine-okunur ana kaynak tablosu](./RESOURCES.csv): 93 ana kaynağın bölüm ve yıldız listesi eşlemesi
