@@ -1,10 +1,10 @@
 # GitHub Kaynak Haritası
 
-**Belge güncelleme tarihi:** 2026-08-24  
+**Belge güncelleme tarihi:** 2026-12-13<br>
 **Kapsam:** Yapay zekâ, ajanlar, Python, veri bilimi, web/mobil geliştirme, güvenlik, oyun, trading/quant ve web/uygulama arayüz tasarımı.  
-**GitHub yıldız listelerinin durumu:** 14 liste oluşturuldu. Haritadaki 93 benzersiz kaynak 01–13 numaralı listelerde sınıflandırıldı; küratörlü `14-Trending-Weekly` listesi şu anda boş.
+**GitHub yıldız listeleri** 14 kategoriden oluşur. [`RESOURCES.csv`](./RESOURCES.csv) ana kaynakları 01–13 numaralı listelerle eşleştirir. `14-Trending-Weekly` haftalık incelemelere ayrılmıştır.
 
-Bu harita 15 konu bölümü içinde 93 benzersiz açık kaynak depo bağlantısı içerir. Belge güncelleme tarihi, her projenin o tarihte yeniden doğrulandığı anlamına gelmez; kullanmadan önce projenin güncel bakım, lisans ve güvenlik durumunu kontrol edin.
+Bu harita 15 konu bölümü içinde 94 benzersiz açık kaynak depo bağlantısı içerir. Belge güncelleme tarihi, her projenin o tarihte yeniden doğrulandığı anlamına gelmez; kullanmadan önce projenin güncel bakım, lisans ve güvenlik durumunu kontrol edin.
 
 ## Hızlı gezinme
 
@@ -38,6 +38,7 @@ Bu seçki yalnızca yıldız sayısına göre hazırlanmadı. Ana ölçütler: r
 | [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | Python ve .NET ile üretim düzeyi ajan/workflow altyapısı |
 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | Uzun süre çalışan, durumlu ve insan onaylı graph tabanlı ajanlar |
 | [google/adk-python](https://github.com/google/adk-python) | Google ekosistemi ve çoklu-ajan orkestrasyonu |
+| [google-research/harness2](https://github.com/google-research/harness2) | Harness², modeli yeniden eğitmeden ajanın talimatlarını ve araç kullanımını sınar. İşe yarayan değişiklikleri sonraki görevlerde kullanır. |
 | [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | Tip güvenli Python ajanları ve doğrulanmış çıktılar |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | Rol tabanlı çoklu-ajan ekipleri |
 | [huggingface/smolagents](https://github.com/huggingface/smolagents) | Az kodla, modelden bağımsız Code Agent geliştirme |
@@ -253,10 +254,10 @@ Bu seçki yalnızca yıldız sayısına göre hazırlanmadı. Ana ölçütler: r
 
 [Tüm yıldızları ve listeleri aç](https://github.com/stars/ceyhunyildizcy-oss). Liste numaraları, 08’den sonra kaynak haritasındaki bölüm numaralarıyla birebir ilerlemez; yakın tasarım alanları daha kullanışlı bir liste yapısı için birleştirilmiştir.
 
-| Oluşturulan liste | Kaynak haritasındaki karşılığı | Bu belge güncellendiğindeki durum |
+| Oluşturulan liste | Kaynak haritasındaki karşılığı | Katalogdaki kaynak sayısı |
 |---|---|---|
 | [01-AI-LLM](https://github.com/stars/ceyhunyildizcy-oss/lists/01-ai-llm) | Bölüm 01 | 5 depo |
-| [02-Agent-Frameworks](https://github.com/stars/ceyhunyildizcy-oss/lists/02-agent-frameworks) | Bölüm 02 | 9 depo |
+| [02-Agent-Frameworks](https://github.com/stars/ceyhunyildizcy-oss/lists/02-agent-frameworks) | Bölüm 02 | 10 depo |
 | [03-Coding-Browser-Agents](https://github.com/stars/ceyhunyildizcy-oss/lists/03-coding-browser-agents) | Bölüm 03 | 6 depo |
 | [04-Python-Data-APIs](https://github.com/stars/ceyhunyildizcy-oss/lists/04-python-data-apis) | Bölüm 04 | 8 depo |
 | [05-Web-Mobile-Development](https://github.com/stars/ceyhunyildizcy-oss/lists/05-web-mobile-development) | Bölüm 05 | 7 depo |
@@ -268,13 +269,13 @@ Bu seçki yalnızca yıldız sayısına göre hazırlanmadı. Ana ölçütler: r
 | [11-Dashboard-Trading-UI](https://github.com/stars/ceyhunyildizcy-oss/lists/11-dashboard-trading-ui) | Bölüm 14 | 7 depo |
 | [12-Agent-Generative-UI](https://github.com/stars/ceyhunyildizcy-oss/lists/12-agent-generative-ui) | Bölüm 15 | 6 depo |
 | [13-Design-System-Quality](https://github.com/stars/ceyhunyildizcy-oss/lists/13-design-system-quality) | Bölüm 11 | 4 depo |
-| [14-Trending-Weekly](https://github.com/stars/ceyhunyildizcy-oss/lists/14-trending-weekly) | Dönemsel, kaynak haritasından bağımsız seçki | Küratörlüdür; şu anda boş |
+| [14-Trending-Weekly](https://github.com/stars/ceyhunyildizcy-oss/lists/14-trending-weekly) | Dönemsel, kaynak haritasından bağımsız seçki | Ana sayımın dışında |
 
 `14-Trending-Weekly` otomatik doldurulmaz. Bir depo eklenmeden önce lisans, bakım durumu, ana depo olup olmadığı ve güvenlik riski yeniden değerlendirilir.
 
 ## Yıldızlanan başlangıç tasarım paketi
 
-Aşağıdaki 22 depo ilk aşamada yıldızlanan tasarım seçkisidir. Sonraki aşamada haritadaki 93 benzersiz kaynağın tamamı 01–13 numaralı listelere dağıtılmıştır; kesin eşleme [`RESOURCES.csv`](./RESOURCES.csv) dosyasındadır.
+Aşağıdaki 22 depo ilk aşamada yıldızlanan tasarım seçkisidir. 94 ana kaynağın hangi listelere karşılık geldiği [`RESOURCES.csv`](./RESOURCES.csv) dosyasındadır.
 
 1. [penpot/penpot](https://github.com/penpot/penpot)
 2. [shadcn-ui/ui](https://github.com/shadcn-ui/ui)

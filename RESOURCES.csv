@@ -8,6 +8,7 @@ section_no,section_title,repository,url,star_list
 "02","Ajan framework’leri","microsoft/agent-framework","https://github.com/microsoft/agent-framework","02-Agent-Frameworks"
 "02","Ajan framework’leri","langchain-ai/langgraph","https://github.com/langchain-ai/langgraph","02-Agent-Frameworks"
 "02","Ajan framework’leri","google/adk-python","https://github.com/google/adk-python","02-Agent-Frameworks"
+"02","Ajan framework’leri","google-research/harness2","https://github.com/google-research/harness2","02-Agent-Frameworks"
 "02","Ajan framework’leri","pydantic/pydantic-ai","https://github.com/pydantic/pydantic-ai","02-Agent-Frameworks"
 "02","Ajan framework’leri","crewAIInc/crewAI","https://github.com/crewAIInc/crewAI","02-Agent-Frameworks"
 "02","Ajan framework’leri","huggingface/smolagents","https://github.com/huggingface/smolagents","02-Agent-Frameworks"

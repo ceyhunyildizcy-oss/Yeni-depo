@@ -2,6 +2,12 @@
 
 Bu depo bir kaynak kataloğudur; listelenen projeleri kuran, çalıştıran veya birlikte çalışabilirliklerini garanti eden bir yazılım paketi değildir.
 
+## 13 Aralık 2026 — Harness²
+
+- [Google Research’ün Harness² projesi](https://github.com/google-research/harness2), aynı görevde farklı ajan talimatlarını ve araç kullanım biçimlerini karşılaştırmak için `02-Agent-Frameworks` kategorisine eklendi. Katalogda 94 ana kaynak ve 2 opsiyonel entegrasyon bulunuyor.
+- Google Research’ün herkese açık ana deposu arşivlenmemiş. [Apache 2.0 lisansı](https://github.com/google-research/harness2/blob/main/LICENSE), [kurulum rehberi](https://github.com/google-research/harness2/blob/main/docs/SETUP.md) ve [2 Kasım 2026 tarihli son değişiklik](https://github.com/google-research/harness2/commit/6868817518876de8fd170c6a8354daca273b6191) kontrol edildi. Proje kurulmadı veya çalıştırılmadı.
+- [Güvenlik sayfasında](https://github.com/google-research/harness2/security) yayımlanmış bir duyuru veya güvenlik politikası görülmedi. [Proje belgelerine göre](https://github.com/google-research/harness2#web-access) ajanların ağ erişimi sınırsız ve Codex’in korumalı çalışma ortamı devre dışı. Denemeler için ağ erişimi kısıtlanmış, ayrı bir ortam kullanın.
+
 ## 29 Ağustos 2026 — opsiyonel ajan entegrasyonları
 
 - `NulightJens/rocket-fuel-skill` ana GitHub deposu, MIT lisansı, resmi README kurulum biçimi ve Claude Code + Codex workflow amacı doğrulandı.
