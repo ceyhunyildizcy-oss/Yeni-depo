@@ -14,12 +14,12 @@ AI, ajanlar, yazılım geliştirme, trading ve web/mobil arayüz tasarımı içi
 
 ## İçerik durumu
 
-- 93 küratörlü ana açık kaynak depo
+- 94 küratörlü ana açık kaynak depo
 - 2 doğrulanmış opsiyonel ajan/gateway entegrasyonu
-- Toplam 95 benzersiz referans depo
+- Toplam 96 benzersiz referans depo
 - 15 konu bölümü
 - 14 GitHub yıldız listesi
-- 93 ana kaynak, 01–13 numaralı listelerde konuya göre sınıflandırılmıştır
+- 94 ana kaynak, `RESOURCES.csv` içinde 01–13 numaralı listelerle eşleştirilmiştir
 - Opsiyonel Rocket Fuel ve OmniRoute entegrasyonları çekirdek yıldız listelerini/MCP yapılandırmasını otomatik değiştirmez
 - `14-Trending-Weekly` yalnızca haftalık insan incelemesiyle güncellenen dinamik listedir
 
@@ -27,11 +27,11 @@ AI, ajanlar, yazılım geliştirme, trading ve web/mobil arayüz tasarımı içi
 
 - [MCP Starter Kit](./MCP-STARTER-KIT/README.md): VS Code ve diğer MCP istemcileri için kullanıma hazır, güvenli başlangıç yapılandırması
 - [Codex + Rocket Fuel + OmniRoute](./MCP-STARTER-KIT/CODEX-OMNIROUTE.md): opsiyonel çoklu-ajan ve AI gateway entegrasyon rehberi
-- [GitHub Kaynak Haritası](./GITHUB-KAYNAK-HARITASI.md): 93 küratörlü ana kaynak, teknoloji kombinasyonları ve güvenlik kuralları
+- [GitHub Kaynak Haritası](./GITHUB-KAYNAK-HARITASI.md): 94 küratörlü ana kaynak, teknoloji kombinasyonları ve güvenlik kuralları
 - [Muhasebe ve OCR Türkiye Kaynakları](./MUHASEBE-OCR-TURKIYE-KAYNAKLARI.md): PaddleOCR ve OpenAccountants Türkiye paketi için doğrulanmış kaynak bağlantıları ve lisans notları
 - [Kullanım Rehberi](./KULLANIM-REHBERI.md): seçim, değerlendirme ve uygulama akışı
 - [Katkı Rehberi](./CONTRIBUTING.md): yeni kaynak önerme ve güncelleme ölçütleri
-- [Makine-okunur ana kaynak tablosu](./RESOURCES.csv): 93 ana kaynağın bölüm ve yıldız listesi eşlemesi
+- [Makine-okunur ana kaynak tablosu](./RESOURCES.csv): 94 ana kaynağın bölüm ve yıldız listesi eşlemesi
 - [Opsiyonel entegrasyon tablosu](./OPTIONAL-INTEGRATIONS.csv): Rocket Fuel ve OmniRoute doğrulama kaydı
 - [Doğrulama Kaydı](./VERIFICATION.md): neyin doğrulandığı ve neyin doğrulanmadığı
 - [Güvenlik Politikası](./SECURITY.md): riskli veya ele geçirilmiş bağlantıları bildirme yolu
